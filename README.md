@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CodeSensei
 
 CodeSensei is a Manifest V3 Chrome Extension for coding platforms. It opens only when the user clicks it, reads the current problem and visible editor code, then provides summaries, progressive hints, edge cases, code analysis, complexity estimates, and explanation notes.
@@ -91,3 +92,7 @@ Add a new scraper object in `src/content/scrapers.js`:
 ```
 
 Keep handlers small and use the generic fallback for page structures that change frequently.
+=======
+# CodeSensei-AI
+CodeSensei is a Chrome extension that acts as an AI-powered coding mentor, helping users understand problems, generate hints, analyze code, and explore edge cases directly on coding platforms.
+>>>>>>> c50c7cfea2b0d0f45111875090f8b6dec6bbf27e
