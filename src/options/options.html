@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CodeSensei Settings</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>CodeSensei Settings</h1>
+        <p>Configure privacy, AI backend, saved notes, and explanation behavior.</p>
+      </header>
+
+      <section>
+        <h2>AI Backend</h2>
+        <label>
+          Backend URL
+          <input id="backendUrl" type="url" placeholder="http://localhost:8787">
+        </label>
+        <p class="hint">Leave blank to use local heuristic analysis only.</p>
+      </section>
+
+      <section>
+        <h2>Preferences</h2>
+        <label>
+          Default mode
+          <select id="mode">
+            <option value="interview">Interview Mode</option>
+            <option value="learning">Learning Mode</option>
+          </select>
+        </label>
+        <label>
+          Explanation level
+          <select id="explanationLevel">
+            <option value="beginner">Beginner friendly</option>
+            <option value="interview">Interview level</option>
+          </select>
+        </label>
+        <label class="check">
+          <input id="darkMode" type="checkbox">
+          Dark mode panel
+        </label>
+      </section>
+
+      <section>
+        <div class="row">
+          <h2>Saved Problems</h2>
+          <button id="clearSaved" class="secondary">Clear</button>
+        </div>
+        <div id="savedList" class="saved"></div>
+      </section>
+
+      <footer>
+        <button id="save" class="primary">Save Settings</button>
+        <p id="status"></p>
+      </footer>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

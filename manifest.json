@@ -1,0 +1,82 @@
+{
+  "manifest_version": 3,
+  "name": "CodeSensei",
+  "description": "AI-assisted problem summaries, hints, edge cases, and code review for coding platforms.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "116",
+  "action": {
+    "default_title": "CodeSensei",
+    "default_popup": "src/popup/popup.html"
+  },
+  "background": {
+    "service_worker": "src/background/service-worker.js"
+  },
+  "options_page": "src/options/options.html",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://leetcode.com/*",
+    "https://www.hackerrank.com/*",
+    "https://www.codechef.com/*",
+    "https://codeforces.com/*",
+    "https://atcoder.jp/*",
+    "https://www.geeksforgeeks.org/*",
+    "https://www.interviewbit.com/*",
+    "https://www.codingninjas.com/*",
+    "https://www.topcoder.com/*",
+    "https://www.spoj.com/*",
+    "https://www.hackerearth.com/*",
+    "https://github.com/*",
+    "https://gitlab.com/*",
+    "https://replit.com/*",
+    "https://studio.code.org/*",
+    "https://www.freecodecamp.org/*",
+    "https://www.codecademy.com/*",
+    "https://projecteuler.net/*",
+    "https://exercism.org/*",
+    "https://www.codewars.com/*",
+    "http://localhost:8787/*",
+    "http://127.0.0.1:8787/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://leetcode.com/*",
+        "https://www.hackerrank.com/*",
+        "https://www.codechef.com/*",
+        "https://codeforces.com/*",
+        "https://atcoder.jp/*",
+        "https://www.geeksforgeeks.org/*",
+        "https://www.interviewbit.com/*",
+        "https://www.codingninjas.com/*",
+        "https://www.topcoder.com/*",
+        "https://www.spoj.com/*",
+        "https://www.hackerearth.com/*",
+        "https://github.com/*",
+        "https://gitlab.com/*",
+        "https://replit.com/*",
+        "https://studio.code.org/*",
+        "https://www.freecodecamp.org/*",
+        "https://www.codecademy.com/*",
+        "https://projecteuler.net/*",
+        "https://exercism.org/*",
+        "https://www.codewars.com/*"
+      ],
+      "css": [
+        "src/content/panel.css"
+      ],
+      "js": [
+        "src/content/scrapers.js",
+        "src/content/editor-readers.js",
+        "src/content/analysis-engine.js",
+        "src/content/panel.js",
+        "src/content/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

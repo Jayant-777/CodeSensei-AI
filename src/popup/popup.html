@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CodeSensei</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header>
+        <h1>CodeSensei</h1>
+        <p>Summaries, hints, edge cases, and code review when you ask for them.</p>
+      </header>
+
+      <section class="controls">
+        <label>
+          Mode
+          <select id="mode">
+            <option value="interview">Interview Mode</option>
+            <option value="learning">Learning Mode</option>
+          </select>
+        </label>
+        <label>
+          Explanation
+          <select id="explanationLevel">
+            <option value="beginner">Beginner friendly</option>
+            <option value="interview">Interview level</option>
+          </select>
+        </label>
+        <label class="check">
+          <input id="darkMode" type="checkbox">
+          Dark mode
+        </label>
+      </section>
+
+      <button id="openPanel" class="primary">Open CodeSensei</button>
+      <button id="options" class="secondary">Settings</button>
+      <p id="status" class="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
